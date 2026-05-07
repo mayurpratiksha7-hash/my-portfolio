@@ -3,69 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professional Portfolio | Pratiksha Mayur</title>
+    <title>Pratiksha Mayur | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <nav>
-        <div class="nav-container">
-            <div class="logo">Portfolio.</div>
-            <div class="links">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#achievements">Achievements</a>
-                <a href="#blog">Blog</a>
-            </div>
-        </div>
+        <div class="logo">PM<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
     </nav>
 
-    <header class="hero">
+    <header id="home" class="hero">
         <div class="hero-content">
-            <h1>Hi, I'm <span class="highlight">Pratiksha Mayur</span></h1>
-            <p>IT Student & Aspiring Professional</p>
-            <a href="mailto:mayurpratiksha7@gmail.com" class="btn">Get In Touch</a>
+            <span class="greeting">Hello, I am</span>
+            <h1>Pratiksha Mayur</h1>
+            <h2 class="typing-text">Electronics & Communication Engineer</h2>
+            <p>I specialize in bridging hardware and software through IoT, AI, and modern Web Development. Currently pursuing my B.E. at Bangalore Institute of Technology.</p>
+            <div class="cta-group">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="mailto:mayurpratiksha7@gmail.com" class="btn secondary">Get In Touch</a>
+            </div>
         </div>
     </header>
 
-    <main class="container">
-        <section id="about" class="card">
-            <h2>About Me</h2>
-            <p><strong>Education:</strong> Banglore Institute of Technology, Electronics and Communication Engineering</p>
-            <p><strong>Contact:</strong> <div mayurpratiksha2007@gmail.com=""></div></p>
-            <p><strong>Location:</strong> <div Banglore,India=""></div></p>
-            <p>I am Pratiksha Mayur, 1st year ECE student pursing Engineering in Bangalore institute of technology,banglore Karnataka, India. I was born on 6 June2007 and I am an Indian national. I am currently pursuing a Bachelor of Engineering (B.E.) in Electronics and Communication Engineering. I am fluent in English, Hindi, and Kannada. I have a keen interest in coding and enjoy reading books and listening to music in my free time. I possess basic programming knowledge along with good communication and teamwork skills, which help me in my academic and project work..</p>
-            <p>I am a life long learner who enjoys bridging the gap between complex engineering concepts and creative problem solving.</p>
-        </section>
-
-        <section id="skills" class="card">
-            <h2>Professional Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-item">Project Management</div>
-                <div class="skill-item">Problem Solving</div>
+    <section id="about" class="container">
+        <h2 class="section-title">01. About Me</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>I am a tech enthusiast based in Karnataka, India, with a deep interest in how electronic systems can be made smarter using code. My journey started with a fascination for circuits, which evolved into a passion for full-stack development and Artificial Intelligence.</p>
+                <div class="education-box">
+                    <h3>Education</h3>
+                    <div class="edu-item">
+                        <strong>Bachelor of Engineering (ECE)</strong>
+                        <p>Bangalore Institute of Technology (BIT)</p>
+                        <span class="date">2025 — 2029 (Expected)</span>
+                    </div>
+                </div>
             </div>
-        </section>
-
-        <section id="achievements" class="card">
-            <h2>Achievements</h2>
-            <ul class="styled-list">
-                <li>Successfully completed Getting started with Artificial Intelligence Certification.</li>
-                <li>Led a team of 6 for Smart gas leakage detector project.</li>
-                <li>
-                 <strong>Smart gas leakage detector project</strong>
-                 <p>Developed a real-time monitoring system that detects gas leaks using semiconductor sensors. The project involved circuit design, sensor calibration, and programming an alert system to ensure household safety.</p></li>            
+            <div class="skills-highlight">
+                <h3>Core Stack</h3>
+                <ul class="skill-list">
+                    <li>Python & C</li>
+                    <li>HTML/CSS</li>
+                    <li>IoT Architectures</li>
+                    <li>Signal Analysis</li>
                 </ul>
-        </section>
+            </div>
+        </div>
+    </section>
 
-        <section id="blog" class="card">
-            <h2>Interests & Blog</h2>
-            <p>Beyond the classroom, I enjoy <strong>reading books</strong>,<strong>watching movies</strong>,<strong>browsing the internet</strong>, <strong>exploring new technologies</strong>,<strong>learning new AI tools</strong>,<strong> Experimenting with new recipes in kitchen</strong>,<strong>playing indoor and outdoor games</strong>, <strong>Artificial Intelligence</strong> and </strong>. In my free time, you'll find me hiking or reading tech journals.</p>
-        </section>
-    </main>
+    <section id="experience" class="container dark-bg">
+        <h2 class="section-title">02. Journey</h2>
+        <div class="timeline">
+            <div class="timeline-card">
+                <h4>AI Specialization</h4>
+                <p>Completed "Getting Started with Artificial Intelligence" course, focusing on neural network basics and machine learning logic.</p>
+            </div>
+            <div class="timeline-card">
+                <h4>Technical Blogging</h4>
+                <p>Launched a tech blog to document findings in electronics and coding, fostering a community of learners.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">03. Featured Projects</h2>
+        <div class="project-display">
+            <div class="project-item">
+                <div class="p-info">
+                    <h3>Smart Gas Leakage Detector</h3>
+                    <p>A safety-first electronic system utilizing MQ sensors to detect methane/LPG leaks and trigger real-time alarms.</p>
+                    <div class="tech-tags"><span>Sensors</span> <span>Embedded C</span> <span>Safety Tech</span></div>
+                </div>
+            </div>
+            <div class="project-item">
+                <div class="p-info">
+                    <h3>IoT Smart Irrigation</h3>
+                    <p>An automated farming system that uses moisture sensors and Python scripts to optimize water usage in crops.</p>
+                    <div class="tech-tags"><span>IoT</span> <span>Python</span> <span>Automation</span></div>
+                </div>
+            </div>
+            <div class="project-item">
+                <div class="p-info">
+                    <h3>Oscillo-Based Signal Analyzer</h3>
+                    <p>Designed a project to measure and visualize electrical waveforms, improving precision in lab testing.</p>
+                    <div class="tech-tags"><span>Hardware</span> <span>Signal Processing</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills-non-tech" class="container dark-bg">
+    <h2 class="section-title">04. Non Technical Skills</h2>
+    <div class="blog-grid">
+        
+        <div class="blog-card">
+            <span class="category">Soft Skill</span>
+            <h4>Communication</h4>
+            <p>Effectively conveying technical concepts to diverse audiences through blogging and presentations.</p>
+        </div>
+
+        <div class="blog-card">
+            <span class="category">Soft Skill</span>
+            <h4>Leadership</h4>
+            <p>Experience in coordinating team tasks and leading project initiatives during academic workshops.</p>
+        </div>
+
+        <div class="blog-card">
+            <span class="category">Soft Skill</span>
+            <h4>Teamwork</h4>
+            <p>Collaborating with peers in lab environments to solve complex engineering problems efficiently.</p>
+        </div>
+
+        <div class="blog-card">
+            <span class="category">Soft Skill</span>
+            <h4>Time Management</h4>
+            <p>Balancing rigorous engineering coursework with project development and technical writing.</p>
+        </div>
+
+    </div>
+</section>
 
     <footer>
-        <p>&copy; 2026 Pratiksha Mayur. All Rights Reserved.</p>
+        <div class="footer-content">
+            <h2>Let's build something together.</h2>
+            <p>Currently looking for internship opportunities and collaborative projects.</p>
+            <div class="contact-info">
+                <span>+91 6363018445</span> | <span>mayurpratiksha7@gmail.com</span>
+            </div>
+            <div class="socials">
+                <p>Located in Karnataka, India</p>
+            </div>
+            <hr>
+            <p class="copyright">Designed & Built by Pratiksha Mayur &copy; 2026</p>
+        </div>
     </footer>
 
 </body>
